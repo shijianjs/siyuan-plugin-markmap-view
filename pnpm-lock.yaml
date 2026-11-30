@@ -189,8 +189,8 @@ importers:
         specifier: 1.65.1
         version: 1.65.1
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -214,13 +214,13 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.3.8
-        version: 8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1)
+        version: 8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1)
       vite-plugin-static-copy:
         specifier: ^4.1.1
-        version: 4.1.1(vite@8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1))
+        version: 4.1.1(vite@8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1))
       vite-plugin-zip-pack:
         specifier: ^1.0.5
-        version: 1.2.4(vite@8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1))
+        version: 1.2.4(vite@8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1))
 
 packages:
 
@@ -478,8 +478,8 @@ packages:
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1667,7 +1667,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -2555,20 +2555,20 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite-plugin-static-copy@4.1.1(vite@8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1)):
+  vite-plugin-static-copy@4.1.1(vite@8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1)):
     dependencies:
       chokidar: 3.6.0
       p-map: 7.1.1
       picocolors: 1.1.1
       tinyglobby: 0.2.17
-      vite: 8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1)
+      vite: 8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1)
 
-  vite-plugin-zip-pack@1.2.4(vite@8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1)):
+  vite-plugin-zip-pack@1.2.4(vite@8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1)):
     dependencies:
       jszip: 3.10.1
-      vite: 8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1)
+      vite: 8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1)
 
-  vite@8.3.8(@types/node@26.6.6)(sass@1.108.2)(yaml@2.8.1):
+  vite@8.3.8(@types/node@26.6.11)(sass@1.108.2)(yaml@2.8.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2576,7 +2576,7 @@ snapshots:
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       fsevents: 2.3.3
       sass: 1.108.2
       yaml: 2.8.1
